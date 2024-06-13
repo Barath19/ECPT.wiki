@@ -15,6 +15,6 @@ With Submanifold Sparse Convolutions, the set of active sites is unchanged. Acti
 
 
 References:
-[How does sparse convolution work?](https://towardsdatascience.com/how-does-sparse-convolution-work-3257a0a8fd1)
-[Facebook Research](https://github.com/facebookresearch/SparseConvNet)
-[Sparse Convolution Explained](https://rancheng.github.io/Sparse-Convolution-Explained/)
+1. [How does sparse convolution work?](https://towardsdatascience.com/how-does-sparse-convolution-work-3257a0a8fd1)
+2. [Facebook Research](https://github.com/facebookresearch/SparseConvNet)
+3. [Sparse Convolution Explained](https://rancheng.github.io/Sparse-Convolution-Explained/)
