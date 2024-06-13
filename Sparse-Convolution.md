@@ -5,9 +5,11 @@ Computational Pipeline
 
 
 With regular 3x3 convolutions, the set of active (non-zero) sites grows rapidly:
+
 ![Regular convolution](https://github.com/btgraham/SparseConvNet/raw/master/img/i.gif)
 
 With Submanifold Sparse Convolutions, the set of active sites is unchanged. Active sites look at their active neighbors (green); non-active sites (red) have no computational overhead:
+
 ![Submanifold sparse convolution](https://github.com/btgraham/SparseConvNet/blob/master/img/img.gif)
 
 
